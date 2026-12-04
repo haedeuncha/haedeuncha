@@ -4,15 +4,15 @@
 
 ## 🏆 팀 프로젝트
 
-### [AI 마피아 게임](https://github.com/encore-ai-campus/aio-01-p2-team4) · 팀 프로젝트 2등
+### [AI 마피아 게임](https://github.com/haedeuncha/aio-01-p2-team4) · 팀 프로젝트 2등
 사람과 AI 플레이어가 대화하고 추리하는 마피아 게임입니다.
 - 담당: 프론트엔드 연결, 관리자 화면 및 AI 에이전트 로그 조회
 
-### [온기케어](https://github.com/encore-ai-campus/aio-01-p3-team3) · 팀 프로젝트 1등
+### [온기케어](https://github.com/haedeuncha/aio-01-p3-team3) · 팀 프로젝트 1등
 어르신의 상태와 긴급 상황을 보호자가 확인할 수 있도록 돕는 AI 케어 시스템입니다. 시연에 사용된 센서와 기기 데이터는 모의 데이터입니다.
 - 담당: AI 에이전트 작업
 
-### [다정약국](https://github.com/encore-ai-campus/aio-01-p4-team3) · 팀 프로젝트 1등
+### [다정약국](https://github.com/haedeuncha/aio-01-p4-team3) · 팀 프로젝트 1등
 약국 직원과 어르신의 문의를 돕고, 필요한 업무를 약사에게 연결하는 서비스입니다.
 - 담당: Next.js 프론트엔드 화면
 
@@ -21,3 +21,4 @@
 **대치루틴** — 자녀의 공부 습관을 돕는 앱을 준비하며, 부모님 대상 콘텐츠와 SNS 홍보를 기획하고 있습니다. 현재 출시 준비 중입니다.
 
 > 순위는 팀 프로젝트의 성과입니다.
+프로젝트 저장소는 팀 원본을 포크해 보관하고 있습니다.
